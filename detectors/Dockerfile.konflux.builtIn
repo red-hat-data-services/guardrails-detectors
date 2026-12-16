@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9@sha256:1d62b1883cb801db5602de69e125bc565651709dd454556f13a722b731445820 as base
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9@sha256:cdad2bb34938366adda32bf0577b401825b78c0f07bcf2bbd3242b684320a5eb as base
 # pip>=26.2.2 fixes CVE-2026-8643 (path traversal via entry point names)
 RUN microdnf update -y && \
     microdnf install -y --nodocs \
