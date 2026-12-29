@@ -195,8 +195,8 @@ shellingham==1.5.4 \
     --hash=sha256:cba34452945d56055ba7d640962adf62a36730a740a0bd9fac2f08a8b2433273
     # via typer
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
-starlette==1.10.0 \
-    --hash=sha256:0a1c5e3bc908c1aaa18cf2ba5b54f5e0d509132740b18ad0ac3d98a57a617288
+starlette==1.11.2 \
+    --hash=sha256:3ea3ad1b5ec21e5fcf6e0eca223044e3f4f1b7f09ea9f9231ddf4780e972e79a
     # via
     #   fastapi
     #   prometheus-fastapi-instrumentator
