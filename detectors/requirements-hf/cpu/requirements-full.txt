@@ -71,16 +71,16 @@ httpcore==1.0.9 \
     --hash=sha256:b59e28c75717c4fcae87682302106837ff0b75ed1c598445cf21e50068bea322
     # via httpx
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cpu-ubi9/simple/
-httpcore2==2.16.0 ; sys_platform != 'emscripten' \
-    --hash=sha256:b6a9375275b711211e0f76ab4e285b939c253410be2fcb653a35af57a73ba77e
+httpcore2==2.17.0 ; sys_platform != 'emscripten' \
+    --hash=sha256:cbcd7c58af78c11179be81478837334379b8541e27e34f319496241437bfa88c
     # via httpx2
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cpu-ubi9/simple/
 httpx==0.28.1 \
     --hash=sha256:be1d92ea099c115bb7171e2efc5f89a2269886f986c9185144861c675e116220
     # via guardrails-detectors (pyproject.toml)
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cpu-ubi9/simple/
-httpx2==2.16.0 \
-    --hash=sha256:4120697d7b792a5ae7a06a0a78a2938e7ccfe2ab047e05db4dff24759de81ff6
+httpx2==2.17.0 \
+    --hash=sha256:8b050f4ecbf80c65e81018f60b015305e954b095d1ee83feab1036529b6123d8
     # via huggingface-hub
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cpu-ubi9/simple/
 huggingface-hub==2.3.0 \
